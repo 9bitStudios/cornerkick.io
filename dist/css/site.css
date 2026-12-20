@@ -72,7 +72,7 @@ html:not(.has-cloud) [data-loop-toggle] { display: none; }
 /* Sections */
 .section { padding-block: var(--section-gap); }
 .section--rule { border-top: var(--rule-hair) solid var(--color-rule); }
-.head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--gap-columns); align-items: end; margin-bottom: var(--space-2xl); }
+.head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--gap-columns); align-items: center; margin-bottom: var(--space-2xl); }
 .head .lead { color: var(--color-ink-2); }
 
 /* Profile */
