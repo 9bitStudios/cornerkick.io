@@ -1,6 +1,33 @@
 [
  {
   "mode": "redesign",
+  "depth": "restyle",
+  "scope": "page",
+  "shape": "Index-First",
+  "theme": "cobalt",
+  "axes": "light/grotesk-sans/cool",
+  "hero": "Stage",
+  "nav": "masthead",
+  "footer": "colophon block",
+  "imagery": "product capture, certificate",
+  "photos": [],
+  "entry": "next/index.html",
+  "fingerprint": "light/grotesk/stage/panels-panels-split-rows",
+  "sections": [
+   "hero",
+   "panels",
+   "panels",
+   "split",
+   "rows",
+   "footer"
+  ],
+  "signature": "an ASCII field settling into ruled lanes that run into the finished build",
+  "waived": [],
+  "prompt": "change the site in the next directory to the Cobalt Hallmark theme",
+  "date": "2027-01-02"
+ },
+ {
+  "mode": "redesign",
   "depth": "full",
   "scope": "page",
   "shape": "Feature Stack",
